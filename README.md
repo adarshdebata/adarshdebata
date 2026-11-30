@@ -213,11 +213,11 @@ Backend developer focused on **Node.js** and **event-driven microservices** for 
 Latest from [Dev Ledger](https://adarshdebata.github.io/dev-ledger/), my engineering blog:
 
 <!-- BLOG-POST-LIST:START -->
-- [Your Fix Is Live. Why Do Users Still See the Old Version?](https://adarshdebata.github.io/dev-ledger/posts/why-users-see-the-old-version/)
-- [Your Load Balancer Is Working. So Why Is One Server Doing All the Work?](https://adarshdebata.github.io/dev-ledger/posts/load-balancer-one-busy-server/)
-- [502 Bad Gateway: Who Is the Gateway, and What Went Bad?](https://adarshdebata.github.io/dev-ledger/posts/502-bad-gateway/)
-- [Your App Works with npm. Why Does It Break with pnpm?](https://adarshdebata.github.io/dev-ledger/posts/npm-works-pnpm-breaks/)
-- [It Worked Yesterday. What Does Your Lockfile Actually Lock?](https://adarshdebata.github.io/dev-ledger/posts/what-your-lockfile-locks/)
+- [docker compose up Said Started. Why Is Your App Still Failing?](https://adarshdebata.github.io/dev-ledger/posts/docker-compose-up-said-started/)
+- [You Removed the Container. Where Did Your Data Go?](https://adarshdebata.github.io/dev-ledger/posts/where-did-your-container-data-go/)
+- [Your Containers Find Each Other by Name. Who Answers?](https://adarshdebata.github.io/dev-ledger/posts/containers-find-each-other-by-name/)
+- [Why Is Your Docker Image 1 GB?](https://adarshdebata.github.io/dev-ledger/posts/why-your-docker-image-is-1gb/)
+- [You Changed One Line. Why Did Docker Rebuild Everything?](https://adarshdebata.github.io/dev-ledger/posts/why-docker-rebuilt-everything/)
 <!-- BLOG-POST-LIST:END -->
 
 - [Migrating from npm to pnpm](https://adarshdebata.github.io/npm-to-pnpm-migration/)
