@@ -213,11 +213,11 @@ Backend developer focused on **Node.js** and **event-driven microservices** for 
 Latest from [Dev Ledger](https://adarshdebata.github.io/dev-ledger/), my engineering blog:
 
 <!-- BLOG-POST-LIST:START -->
-- [docker compose up Said Started. Why Is Your App Still Failing?](https://adarshdebata.github.io/dev-ledger/posts/docker-compose-up-said-started/)
-- [You Removed the Container. Where Did Your Data Go?](https://adarshdebata.github.io/dev-ledger/posts/where-did-your-container-data-go/)
-- [Your Containers Find Each Other by Name. Who Answers?](https://adarshdebata.github.io/dev-ledger/posts/containers-find-each-other-by-name/)
-- [Why Is Your Docker Image 1 GB?](https://adarshdebata.github.io/dev-ledger/posts/why-your-docker-image-is-1gb/)
-- [You Changed One Line. Why Did Docker Rebuild Everything?](https://adarshdebata.github.io/dev-ledger/posts/why-docker-rebuilt-everything/)
+- [You Just Saved It. Why Does the Page Still Show the Old Data?](https://adarshdebata.github.io/dev-ledger/posts/replica-shows-old-data/)
+- [Your Database Is Fine. Why Is Your App Timing Out?](https://adarshdebata.github.io/dev-ledger/posts/database-fine-app-timing-out/)
+- [Your Query Is Stuck. Who Is It Waiting For?](https://adarshdebata.github.io/dev-ledger/posts/your-query-is-stuck/)
+- [Two Requests Updated the Same Row. Which One Won?](https://adarshdebata.github.io/dev-ledger/posts/two-requests-same-row/)
+- [The Database Crashed Mid-Write. Why Is Your Data Still There?](https://adarshdebata.github.io/dev-ledger/posts/database-crashed-mid-write/)
 <!-- BLOG-POST-LIST:END -->
 
 - [Migrating from npm to pnpm](https://adarshdebata.github.io/npm-to-pnpm-migration/)
